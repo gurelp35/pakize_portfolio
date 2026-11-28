@@ -6,7 +6,7 @@ A responsive, accessible portfolio presenting frontend, full-stack and UX work f
 **GitHub:** https://github.com/gurelp35  
 **LinkedIn:** https://www.linkedin.com/in/pakize-gurel-7998b52a3/
 
-> **Deployment note:** The professional redesign is under review in [Pull Request #1](https://github.com/gurelp35/pakize_portfolio/pull/1). Until that PR is approved and merged, the live GitHub Pages site may show the previous design.
+> **Release history:** The professional redesign was merged in [Pull Request #1](https://github.com/gurelp35/pakize_portfolio/pull/1). Check the [GitHub Actions history](https://github.com/gurelp35/pakize_portfolio/actions) for deployment and quality-check results.
 
 ## Selected projects
 
